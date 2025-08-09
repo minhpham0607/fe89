@@ -14,6 +14,9 @@
     <a (click)="navigateTo('/courses'); $event.preventDefault()" [class.active]="isActiveRoute('/courses')" style="cursor: pointer;">
       <i class="fas fa-book"></i>Courses
     </a>
+    <a (click)="navigateTo('/participant-statistics'); $event.preventDefault()" [class.active]="isActiveRoute('/participant-statistics')" style="cursor: pointer;">
+      <i class="fas fa-chart-bar"></i>Thống kê
+    </a>
     <a (click)="navigateTo('/assignments'); $event.preventDefault()" [class.active]="isActiveRoute('/assignments')" style="cursor: pointer;">
       <i class="fas fa-pen-square"></i>Assignments
     </a>

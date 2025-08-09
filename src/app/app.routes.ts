@@ -14,6 +14,8 @@ import { TakeExamComponent } from './pages/student and instructor/take-exam/take
 import { CategoryComponent } from './pages/admin/category/category.component';
 import { CourseManagementComponent } from './pages/admin/course-management/course-management.component';
 import { RegistrationStatisticsComponent } from './pages/admin/registration-statistics/registration-statistics.component';
+import { CourseStatisticsComponent } from './pages/admin/course-statistics/course-statistics.component';
+import { ParticipantStatisticsComponent } from './pages/admin/participant-statistics/participant-statistics.component';
 import { AdminDashboardComponent } from './pages/admin/admin-dashboard/admin-dashboard.component';
 import { CalendarComponent } from './pages/student and instructor/calendar/calendar.component';
 import { AssignmentsComponent } from './pages/student and instructor/assignments/assignments.component';
@@ -70,6 +72,8 @@ export const routes: Routes = [
   { path: 'admin/system', component: AdminDashboardComponent, data: { title: 'System Settings' }, canActivate: [authGuard, adminGuard] },
   { path: 'admin/logs', component: AdminDashboardComponent, data: { title: 'System Logs' }, canActivate: [authGuard, adminGuard] },
   { path: 'admin/registration-statistics', component: RegistrationStatisticsComponent, data: { title: 'Thống kê đăng ký' }, canActivate: [authGuard, adminGuard] },
+  { path: 'admin/course-statistics', component: CourseStatisticsComponent, data: { title: 'Thống kê khóa học' }, canActivate: [authGuard, adminGuard] },
+  { path: 'admin/participant-statistics', component: ParticipantStatisticsComponent, data: { title: 'Thống kê người tham gia' }, canActivate: [authGuard, adminGuard] },
   
   // Routes for admin sidebar (without /admin prefix)
   { path: 'users', component: AdminDashboardComponent, data: { title: 'User Management' }, canActivate: [authGuard, adminGuard] },
@@ -77,6 +81,8 @@ export const routes: Routes = [
   { path: 'modules', component: AdminDashboardComponent, data: { title: 'Module Management' }, canActivate: [authGuard, adminGuard] },
   { path: 'reports', component: AdminDashboardComponent, data: { title: 'Reports & Analytics' }, canActivate: [authGuard, adminGuard] },
   { path: 'registration-statistics', component: RegistrationStatisticsComponent, data: { title: 'Thống kê đăng ký' }, canActivate: [authGuard, adminGuard] },
+  { path: 'course-statistics', component: CourseStatisticsComponent, data: { title: 'Thống kê khóa học' }, canActivate: [authGuard, adminGuard] },
+  { path: 'participant-statistics', component: ParticipantStatisticsComponent, data: { title: 'Thống kê người tham gia' }, canActivate: [authGuard] }, // ✅ Removed adminGuard to allow instructors
   
   { path: 'category', redirectTo: '/category', pathMatch: 'full' },
   { path: 'course-management', redirectTo: '/course-management', pathMatch: 'full' },
